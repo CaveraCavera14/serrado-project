@@ -1,0 +1,111 @@
+/* ===========================
+   ESTILO GERAL
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+.header {
+    background: #3e7a3c;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid #2d552b;
+}
+
+.header h1 {
+    font-size: 2.6rem;
+}
+
+.header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===========================
+   CARDS DOS ANIMAIS
+=========================== */
+.animal {
+    background: #ffffff;
+    margin-bottom: 35px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.animal:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.animal img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.animal h2 {
+    margin-top: 15px;
+    color: #2f5f2e;
+    font-size: 1.8rem;
+}
+
+.animal p {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+/* ===========================
+   BOTÃO VOLTAR
+=========================== */
+.voltar {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #2f5f2e;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    background: #4a8a47;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .animal img {
+        height: 230px;
+    }
+}

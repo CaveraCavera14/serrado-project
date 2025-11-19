@@ -1,0 +1,205 @@
+/* ----------------------------------------------------- */
+/* FLORA — Estilo Exclusivo da Página Flora do Cerrado   */
+/* ----------------------------------------------------- */
+
+:root {
+    --verde-claro: #90c48b;
+    --verde-escuro: #2d5a27;
+    --amarelo-cerrado: #ffdf6c;
+    --marrom: #6b3e1d;
+    --cinza-texto: #333;
+    --branco: #fff;
+    --fundo: #f6f6f6;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--cinza-texto);
+}
+
+/* ----------------------------------------------------- */
+/* NAVBAR                                                 */
+/* ----------------------------------------------------- */
+
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--verde-escuro);
+    color: var(--branco);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar .logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar nav a {
+    color: var(--branco);
+    margin: 0 16px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav .active {
+    color: var(--amarelo-cerrado);
+}
+
+/* ----------------------------------------------------- */
+/* HERO DA FLORA                                          */
+/* ----------------------------------------------------- */
+
+.flora-hero {
+    background: url("../assets/img/flora_banner.jpg") center/cover no-repeat;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.flora-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: var(--branco);
+    padding: 15px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+/* ----------------------------------------------------- */
+/* SEÇÕES                                                 */
+/* ----------------------------------------------------- */
+
+.section {
+    padding: 70px 80px;
+}
+
+.section.dark {
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    border-radius: 0 0 25px 25px;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--verde-escuro);
+    position: relative;
+}
+
+.section-title::before {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: var(--amarelo-cerrado);
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    border-radius: 2px;
+}
+
+.section-text {
+    font-size: 19px;
+    max-width: 900px;
+    margin-bottom: 40px;
+}
+
+/* ----------------------------------------------------- */
+/* CARDS DE PLANTAS                                       */
+/* ----------------------------------------------------- */
+
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 310px;
+    background: var(--branco);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 22px;
+    padding: 14px;
+    color: var(--verde-escuro);
+}
+
+.card p {
+    padding: 0 14px 20px 14px;
+}
+
+/* ----------------------------------------------------- */
+/* LISTA DE CONSERVAÇÃO                                   */
+/* ----------------------------------------------------- */
+
+.list {
+    list-style: none;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.list li::before {
+    content: "🌱 ";
+}
+
+/* ----------------------------------------------------- */
+/* FOOTER                                                 */
+/* ----------------------------------------------------- */
+
+.footer {
+    background: var(--verde-escuro);
+    color: var(--branco);
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 15px;
+}
